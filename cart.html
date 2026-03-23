@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">☕ Campus Crave</div>
+
+    <div class="nav-buttons">
+        <span id="userName" class="user-name"></span>
+
+        <button onclick="go('index.html')" class="nav-btn">Home</button>
+        <button onclick="go('menu.html')" class="nav-btn">Menu</button>
+
+        <button class="nav-btn">Cart</button>
+
+        <button onclick="logout()" class="nav-btn logout">Logout</button>
+    </div>
+</header>
+
+<!-- CENTERED CART -->
+<div class="cart-container">
+
+    <h2>Your Cart</h2>
+
+    <div id="cartItems"></div>
+
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <button onclick="placeOrder()" class="primary-btn">Place Order</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

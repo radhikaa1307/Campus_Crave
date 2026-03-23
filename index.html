@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Crave</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="loader">☕ Loading Campus Crave...</div>
+
+<script>
+if(!localStorage.getItem("user")){
+    window.location.href = "login.html";
+}
+</script>
+
+<header class="navbar">
+    <div class="logo">☕ Campus Crave</div>
+
+    <div class="nav-buttons">
+        <span id="userName" class="user-name"></span>
+
+        <button onclick="go('index.html')" class="nav-btn">Home</button>
+        <button onclick="go('menu.html')" class="nav-btn">Menu</button>
+
+        <button onclick="go('cart.html')" class="nav-btn">
+            Cart (<span id="cartCount">0</span>)
+        </button>
+
+        <button onclick="logout()" class="nav-btn logout">Logout</button>
+    </div>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Delicious Food, Zero Waiting 🍔</h1>
+        <p>Order from your college canteen instantly & skip queues.</p>
+
+        <button class="primary-btn" onclick="go('menu.html')">Order Now</button>
+    </div>
+</section>
+
+<section class="food-preview">
+    <h2>Popular Items</h2>
+
+    <div class="preview-grid">
+
+        <div class="preview-card">
+            <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2021/12/samosa-recipe.jpg">
+            <h4>Samosa</h4>
+        </div>
+
+        <div class="preview-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Cheeseburger.jpg">
+            <h4>Burger</h4>
+        </div>
+
+        <div class="preview-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Supreme_pizza.jpg">
+            <h4>Pizza</h4>
+        </div>
+
+        <div class="preview-card">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+            <h4>Cold Coffee</h4>
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 Campus Crave</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

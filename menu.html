@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Menu - Campus Crave</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader">☕ Loading Menu...</div>
+
+<header class="navbar">
+    <div class="logo">☕ Campus Crave</div>
+
+    <div class="nav-buttons">
+        <span id="userName" class="user-name"></span>
+
+        <button onclick="go('index.html')" class="nav-btn">Home</button>
+        <button onclick="go('menu.html')" class="nav-btn">Menu</button>
+
+        <button onclick="go('cart.html')" class="nav-btn">
+            Cart (<span id="cartCount">0</span>)
+        </button>
+
+        <button onclick="logout()" class="nav-btn logout">Logout</button>
+    </div>
+</header>
+
+<h2 class="title">Our Menu</h2>
+
+<div class="menu-grid" id="menuItems"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
